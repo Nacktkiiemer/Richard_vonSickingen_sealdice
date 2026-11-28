@@ -26,7 +26,7 @@ if (!seal.ext.find('抽烟')) {
     }
     const decks = seal.deck.draw(ctx, cmdArgs.getArgN(1), true);
     if (decks['exists']) {
-      seal.replyToSender(ctx, msg, '里夏尔特给了{$t玩家}一支' + decks['result']);
+      seal.replyToSender(ctx, msg, seal.format(ctx, '里夏尔特给了{$t玩家}一支') + decks['result']);
       return seal.ext.newCmdExecuteResult(true);
     } else {
       seal.replyToSender(ctx, msg, '抽取牌堆失败，原因：' + decks['err']);
