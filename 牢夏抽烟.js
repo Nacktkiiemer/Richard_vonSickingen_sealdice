@@ -8,13 +8,18 @@
 
 if (!seal.ext.find('抽烟')) {
   const ext = seal.ext.new('抽烟', '秋凯', '1.0.0'); 
-  const cig = ['万宝路', '七星', '骆驼']; 
+  const cig = ['万宝路', '七星', '骆驼','中南海','随机']; 
 
   // 创建命令
   const cmdDrawDecks = seal.ext.newCmdItemInfo();
   cmdDrawDecks.name = '抽烟';
   cmdDrawDecks.help = '找牢夏要一支烟，使用 .抽烟 <品牌>\n牢夏现在有：' + cig.join('、');
   cmdDrawDecks.solve = (ctx, msg, cmdArgs) => {
+    if (cmdArgs.getArgN(1) === 'help') {
+      const ret = seal.ext.newCmdExecuteResult(true);
+      ret.showHelp = true;
+      return ret;
+    }
     if (!cig.includes(cmdArgs.getArgN(1))) {
       const ret = seal.ext.newCmdExecuteResult(true);
       const replies = [
@@ -26,7 +31,7 @@ if (!seal.ext.find('抽烟')) {
     }
     const decks = seal.deck.draw(ctx, cmdArgs.getArgN(1), true);
     if (decks['exists']) {
-      seal.replyToSender(ctx, msg, seal.format(ctx, '里夏尔特给了{$t玩家}一支') + decks['result']);
+      seal.replyToSender(ctx, msg, seal.format(ctx,'里夏尔特给了{$t玩家}一支') + decks['result']);
       return seal.ext.newCmdExecuteResult(true);
     } else {
       seal.replyToSender(ctx, msg, '抽取牌堆失败，原因：' + decks['err']);
