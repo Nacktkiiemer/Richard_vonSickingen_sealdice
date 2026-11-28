@@ -13,7 +13,7 @@ if (!seal.ext.find('抽烟')) {
   // 创建命令
   const cmdDrawDecks = seal.ext.newCmdItemInfo();
   cmdDrawDecks.name = '抽烟';
-  cmdDrawDecks.help = '找牢夏要一支烟，使用 .抽烟 <品牌>\n牢夏现在有：' + cig.join('、');
+  cmdDrawDecks.help = '找牢夏要一支烟，使用 .抽烟 <品牌>\n牢夏的烟盒里有：' + cig.join('、');
   cmdDrawDecks.solve = (ctx, msg, cmdArgs) => {
     if (cmdArgs.getArgN(1) === 'help') {
       const ret = seal.ext.newCmdExecuteResult(true);
