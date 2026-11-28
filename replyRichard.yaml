@@ -1,0 +1,110 @@
+# sealdice: vm-version=v2
+vmVersion: v2
+enable: true
+interval: 0
+items:
+    - enable: true
+      conditions:
+        - condType: textMatch
+          matchType: matchContains
+          value: 早安
+      results:
+        - resultType: replyToSender
+          delay: 0
+          message:
+            - - Guten Morgen.
+              - 1
+            - - Auch einen guten Morgen müssen Sie haben, mein lieber Freund.
+              - 1
+            - - 早安，朋友。你可以偷喝科特的黑咖啡。
+              - 1
+            - - 早上好，朋友。是时候起床上班了！
+              - 1
+            - - 晨安，吾友。愿今日以温柔待你。
+              - 1
+    - enable: true
+      conditions:
+        - condType: textMatch
+          matchType: matchContains
+          value: 晚安
+      results:
+        - resultType: replyToSender
+          delay: 0
+          message:
+            - - Gute Nacht.
+              - 1
+            - - Schlummer ruhe auf deinen Augen, und süsser Friede in deiner Brust☆
+              - 1
+            - - 晚安，朋友。你现在可以开始细数你的贷款、过错，以及人生的每一个尴尬瞬间了。
+              - 1
+            - - 晚安，朋友。梦里什么都有。
+              - 1
+            - - 别了，吾友。愿你好生安眠。
+              - 1
+    - enable: true
+      conditions:
+        - condType: textMatch
+          matchType: matchContains
+          value: Sieg Heil
+      results:
+        - resultType: replyToSender
+          delay: 0
+          message:
+            - - Heil, mein Führer!
+              - 1
+            - - Sieg Heil!
+              - 1
+            - - Heil!
+              - 1
+    - enable: true
+      conditions:
+        - condType: textMatch
+          matchType: matchExact
+          value: 摸摸牢辣脆
+      results:
+        - resultType: replyToSender
+          delay: 0
+          message:
+            - - 一时的经历却摊上一世的花名，怎么这样。
+              - 1
+            - - 里夏尔特…不牢、不牢……
+              - 1
+            - - 分你一支烟的话，也不是不行。
+              - 1
+            - - 别这样、我不是矫情的人。
+              - 1
+    - enable: true
+      conditions:
+        - condType: textMatch
+          matchType: matchExact
+          value: 月泽
+      results:
+        - resultType: replyToSender
+          delay: 0
+          message:
+            - - 车完卡了嘛老泽？
+              - 1
+            - - 老泽老泽苟富贵
+              - 1
+    - enable: true
+      conditions:
+        - condType: textMatch
+          matchType: matchExact
+          value: 闵颂
+      results:
+        - resultType: replyToSender
+          delay: 0
+          message:
+            - - 放学了嘛老颂？
+              - 1
+            - - 老颂老颂苟富贵
+              - 1
+name: reply4900.yaml
+author:
+    - 秋凯_Nacktkiiemer
+version: ""
+createTimestamp: 1791001142
+updateTimestamp: 1791001142
+desc: ""
+storeID: ""
+conditions: []
