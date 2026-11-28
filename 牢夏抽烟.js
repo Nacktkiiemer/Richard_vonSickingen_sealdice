@@ -9,7 +9,7 @@
 if (!seal.ext.find('抽烟')) {
   const ext = seal.ext.new('抽烟', '秋凯', '1.0.0'); 
   const cig = ['万宝路', '七星', '骆驼','好彩','新港','云斯顿','中南海','利群','中华','南京','随机']; 
-
+  const hidden = ['中南海蓝莓爆', '南京九五', '九五之尊'];
   // 创建命令
   const cmdDrawDecks = seal.ext.newCmdItemInfo();
   cmdDrawDecks.name = '抽烟';
@@ -20,7 +20,7 @@ if (!seal.ext.find('抽烟')) {
       ret.showHelp = true;
       return ret;
     }
-    if (!cig.includes(cmdArgs.getArgN(1))) {
+    if (!cig.includes(cmdArgs.getArgN(1)) && !hidden.includes(cmdArgs.getArgN(1))) {
       const ret = seal.ext.newCmdExecuteResult(true);
       const replies = [
         '稀奇。这是哪里的新鲜烟草？', 
