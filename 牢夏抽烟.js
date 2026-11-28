@@ -8,7 +8,7 @@
 
 if (!seal.ext.find('抽烟')) {
   const ext = seal.ext.new('抽烟', '秋凯', '1.0.0'); 
-  const cig = ['万宝路', '七星', '骆驼','中南海','随机']; 
+  const cig = ['万宝路', '七星', '骆驼','好彩','新港','云斯顿','中南海','利群','中华','南京','随机']; 
 
   // 创建命令
   const cmdDrawDecks = seal.ext.newCmdItemInfo();
